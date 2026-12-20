@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Pz10" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFFBFCFF</item>
+    </style>
+</resources>
